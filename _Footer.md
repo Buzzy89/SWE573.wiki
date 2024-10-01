@@ -16,6 +16,3 @@ Git is a distributed version control system that track changes in files and coor
 - **git branch**: List, create, or delete branches.
 - **git checkout <branch>**: Switch to a different branch.
 - **git merge <branch>**: Combine changes from one branch into another.
-
-## Conclusion
-Git is essential for collaborative development, allowing teams to manage and track changes efficiently.
