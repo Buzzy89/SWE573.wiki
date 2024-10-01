@@ -6,8 +6,8 @@ Git is a distributed version control system that track changes in files and coor
 
 ## Key Commands
 
-1 **git init**: Initialize a new Git repository.
-2 **git clone <url>**: Copy an existing repository.
+-1 **git init**: Initialize a new Git repository.
+-2 **git clone <url>**: Copy an existing repository.
 3 **git add <file>**: Stage changes for the next commit.
 4 **git commit -m "message"**: Save staged changes locally.
 5 **git push**: Upload local changes to a remote repository.
